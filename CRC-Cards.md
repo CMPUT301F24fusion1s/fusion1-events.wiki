@@ -1,5 +1,3 @@
-# CRC Cards
-
 | Class Name ||
 |------------|--------------|
 | **Responsibilities** | **Collaborators** |
