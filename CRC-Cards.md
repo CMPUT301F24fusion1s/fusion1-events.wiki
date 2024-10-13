@@ -11,7 +11,6 @@
 | - Join and quit a wait list for event   | - Event |
 | - Accept and decline invitation when chosen | - WaitList  |
 | - quit an event after accepting an invitation   | - Organizer |
-| - Responsibility 4   ||
 
 | Organizer ||
 |------------|--------------|
