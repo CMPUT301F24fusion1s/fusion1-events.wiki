@@ -10,23 +10,40 @@
 | Entrant ||
 |------------|--------------|
 | **Responsibilities** | **Collaborators** |
-| - Responsibility 1   | - Collaborator 1  |
-| - Responsibility 2   | - Collaborator 2  |
-| - Responsibility 3   | - Collaborator 3  |
+| - Join and quit a wait list for event   | - Event |
+| - Accept and decline invitation when chosen | - WaitList  |
+| - quit an event after accepting an invitation   | - Organizer |
 | - Responsibility 4   ||
 
 | Organizer ||
 |------------|--------------|
 | **Responsibilities** | **Collaborators** |
-| - Responsibility 1   | - Collaborator 1  |
-| - Responsibility 2   | - Collaborator 2  |
-| - Responsibility 3   | - Collaborator 3  |
-| - Responsibility 4   ||
+| - Create event   | - System  |
+| - Upload and update poster for an event  | - Event  |
+| - Determine the time and duration   | - WaitList  |
+| - Create a QR code | - Facility|
+| - Determine the number of entrants | | Entrant |
+| - Monitor entrants list and access the final list | | - |
+| - cancel entrants who quite or didn't accept invitation | | - |
+| - Create and manage facility | | - |
 
 | System ||
 |------------|--------------|
 | **Responsibilities** | **Collaborators** |
-| - Responsibility 1   | - Collaborator 1  |
-| - Responsibility 2   | - Collaborator 2  |
-| - Responsibility 3   | - Collaborator 3  |
-| - Responsibility 4   ||
+| - Run lottery | - WaitList  |
+| - Notify lottery participation who didn't opt-out   | - Event |
+| - Rerun lottery for quit seats | - Entrants  |
+| - Firebase integration | - Organizer |
+| - Distinguish the privilege's of user | - Administrator |
+| - Generate a default profile picture | - User |
+| - Allow entrants to opt-out of notification | |
+| - Identify users by device | |
+| - Store events hashed QR code in an organizer database| |
+
+| WaitList| |
+|------------|--------------|
+| **Responsibilities** | **Collaborators** |
+| - Let entrants join a waitlist | - Entrant |
+| - Let entrants leave a waitlist | - System |
+| - keep track of the waitlist | | - Organizer |
+| | | - Administrator |  
