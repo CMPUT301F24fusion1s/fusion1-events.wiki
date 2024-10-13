@@ -54,4 +54,15 @@
 | - Hold information about the event |  - Administrator |
 | - Keep track of interested, invited, accepted, declined, and cancelled entrants | - Entrant |
 | - Allow organizer to view his event details | - System |
+
+
+|Administrator||
+|------------|--------------|
+| **Responsibilities** | **Collaborators** |
+| - Administer and run the facilities |  - Facility |
+| - View and remove events |  - Event |
+| - View and remove profiles |  - Users |
+| - View and remove images |  - System |
+| - Remove hashed data |  -  |
+
   
