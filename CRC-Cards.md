@@ -3,7 +3,7 @@
 |------------|--------------|
 | **Responsibilities** | **Collaborators** |
 | - Save profile information   | - System  |
-| - Update profile information   | -   |
+| - Update profile information   |   |
 
 | Entrant ||
 |------------|--------------|
