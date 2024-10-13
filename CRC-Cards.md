@@ -4,8 +4,6 @@
 | **Responsibilities** | **Collaborators** |
 | - Save profile information   | - System  |
 | - Update profile information   | -   |
-| - Responsibility 3   | -   |
-| - Responsibility 4   |- |
 
 | Entrant ||
 |------------|--------------|
