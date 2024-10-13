@@ -51,7 +51,7 @@
 | Event | |
 |------------|--------------|
 | **Responsibilities** | **Collaborators** |
-| - Hold information about the event | | - Administrator |
+| - Hold information about the event |  - Administrator |
 | - Keep track of interested, invited, accepted, declined, and cancelled entrants | - Entrant |
 | - Allow organizer to view his event details | - System |
   
