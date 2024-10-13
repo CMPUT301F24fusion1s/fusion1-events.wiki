@@ -60,7 +60,7 @@
 | - View and remove events |  - Event |
 | - View and remove profiles |  - Users |
 | - View and remove images |  - System |
-| - Remove hashed data |  -  |
+| - Remove hashed data |  |
 
 | Facility ||
 |------------|--------------|
