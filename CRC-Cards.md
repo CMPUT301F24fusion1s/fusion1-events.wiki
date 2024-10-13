@@ -47,3 +47,11 @@
 | - Let entrants leave a waitlist | - System |
 | - keep track of the waitlist | | - Organizer |
 | | | - Administrator |  
+
+| Event | |
+|------------|--------------|
+| **Responsibilities** | **Collaborators** |
+| - Hold information about the event | | - Administrator |
+| - Keep track of interested, invited, accepted, declined, and cancelled entrants | - Entrant |
+| - Allow organizer to view his event details | - System |
+  
