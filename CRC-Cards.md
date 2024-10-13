@@ -63,4 +63,10 @@
 | - View and remove images |  - System |
 | - Remove hashed data |  -  |
 
+| Facility ||
+|------------|--------------|
+| **Responsibilities** | **Collaborators** |
+| - Host events   | - Organizer  |
+| - Maintain facility schedule   | - Administrator  |
+|| - Event |
   
