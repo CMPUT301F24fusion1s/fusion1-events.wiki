@@ -4,6 +4,7 @@
 | **Responsibilities** | **Collaborators** |
 | - Save profile information   | - System  |
 | - Update profile information   |   |
+| - Opt out of notii| |
 
 | Entrant ||
 |------------|--------------|
@@ -21,28 +22,27 @@
 | - Create a QR code | - Facility|
 | - Determine the number of entrants | | Entrant |
 | - Monitor entrants list and access the final list | | - |
-| - cancel entrants who quite or didn't accept invitation | | - |
-| - Create and manage facility | | - |
+| - cancel entrants who quite or didn't accept invitation | - |
+| - Create and manage facility | - |
+| - Store hash data of the generated QR code| - |
 
 | System ||
 |------------|--------------|
 | **Responsibilities** | **Collaborators** |
-| - Notify lottery participation who didn't opt-out   | - Event |
-| - Rerun lottery for quit seats | - Entrants  |
 | - Firebase integration | - Organizer |
-| - Distinguish the privilege's of user | - Administrator |
+| - Determine access privileges according to user roles | - Administrator |
 | - Generate a default profile picture | - User |
-| - Allow entrants to opt-out of notification | - WaitList |
-| - Identify users by device | |
-| - Store events hashed QR code in an organizer database| |
+| - Identify users by device | - Entrants |
+| | - Event |
+| | - WaitList |
 
 | WaitList| |
 |------------|--------------|
 | **Responsibilities** | **Collaborators** |
 | - Let entrants join a waitlist | - Entrant |
 | - Let entrants leave a waitlist | - System |
-| - keep track of the waitlist | | - Organizer |
-| | | - Administrator |  
+| - keep track of list of entrants on the waitlist | | - Organizer |
+| | - Administrator |  
 
 | Event | |
 |------------|--------------|
@@ -50,12 +50,15 @@
 | - Hold information about the event |  - Administrator |
 | - Keep track of interested, invited, accepted, declined, and cancelled entrants | - Entrant |
 | - Allow organizer to view his event details | - System |
+| - Run the lottery| - WaitList|
+| - Re-run the lottery if someone quits after winning the lottery| - Organizer|
+| - Notify the winners of the lottery who haven't opted out||
 
 
 |Administrator||
 |------------|--------------|
 | **Responsibilities** | **Collaborators** |
-| - Administer and run the facilities |  - Facility |
+| - View and remove facilities |  - Facility |
 | - View and remove events |  - Event |
 | - View and remove profiles |  - Users |
 | - View and remove images |  - System |
@@ -64,7 +67,7 @@
 | Facility ||
 |------------|--------------|
 | **Responsibilities** | **Collaborators** |
-| - Host events   | - Organizer  |
 | - Maintain facility schedule   | - Administrator  |
+|| - Organizer  |
 || - Event |
   
