@@ -4,7 +4,7 @@
 | **Responsibilities** | **Collaborators** |
 | - Save profile information   | - System  |
 | - Update profile information   |   |
-| - Opt out of notii| |
+| - Opt out of notifications| |
 
 | Entrant ||
 |------------|--------------|
@@ -20,11 +20,11 @@
 | - Upload and update poster for an event  | - Event  |
 | - Determine the time and duration   | - WaitList  |
 | - Create a QR code | - Facility|
-| - Determine the number of entrants | | Entrant |
-| - Monitor entrants list and access the final list | | - |
-| - cancel entrants who quite or didn't accept invitation | - |
-| - Create and manage facility | - |
-| - Store hash data of the generated QR code| - |
+| - Determine the number of entrants | - Entrant |
+| - Monitor entrants list and access the final list | |
+| - cancel entrants who quite or didn't accept invitation | |
+| - Create and manage facility | |
+| - Store hash data of the generated QR code| |
 
 | System ||
 |------------|--------------|
