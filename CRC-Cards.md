@@ -41,7 +41,7 @@
 | **Responsibilities** | **Collaborators** |
 | - Let entrants join a waitlist | - Entrant |
 | - Let entrants leave a waitlist | - System |
-| - keep track of list of entrants on the waitlist | | - Organizer |
+| - keep track of list of entrants on the waitlist | - Organizer |
 | | - Administrator |  
 
 | Event | |
