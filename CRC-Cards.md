@@ -27,13 +27,12 @@
 | System ||
 |------------|--------------|
 | **Responsibilities** | **Collaborators** |
-| - Run lottery | - WaitList  |
 | - Notify lottery participation who didn't opt-out   | - Event |
 | - Rerun lottery for quit seats | - Entrants  |
 | - Firebase integration | - Organizer |
 | - Distinguish the privilege's of user | - Administrator |
 | - Generate a default profile picture | - User |
-| - Allow entrants to opt-out of notification | |
+| - Allow entrants to opt-out of notification | - WaitList |
 | - Identify users by device | |
 | - Store events hashed QR code in an organizer database| |
 
