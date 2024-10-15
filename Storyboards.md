@@ -14,3 +14,26 @@
 ![image](https://github.com/user-attachments/assets/a59cec83-022e-4029-bdfa-a7a5e213bb57)
 ![image](https://github.com/user-attachments/assets/fa5286bd-6b14-4d01-8f82-2761f97ae489)
 
+## Organizer Stories
+![image](https://github.com/user-attachments/assets/83df1c6a-372a-4485-aa44-1d2a0d3f8cbb)
+![image](https://github.com/user-attachments/assets/d700fcd5-d703-4c6b-ae1b-b33e32a9facd)
+![image](https://github.com/user-attachments/assets/4e0df566-9829-4a63-b5a4-7b6b93282f89)
+![image](https://github.com/user-attachments/assets/01396f24-bd25-4945-a78e-174da14efcef)
+![image](https://github.com/user-attachments/assets/8f0bbb60-d362-427f-aad0-8d89a992762a)
+![image](https://github.com/user-attachments/assets/f9a1207b-f57f-4e3c-bee8-8de55d4aef9b)
+![image](https://github.com/user-attachments/assets/54614b9c-4369-4ea8-9764-2150ec961a18)
+![image](https://github.com/user-attachments/assets/5cd6dbf7-c94f-4052-97ec-368e39e1be2b)
+![image](https://github.com/user-attachments/assets/1b1352a6-557c-4373-8e1d-a179fe156793)
+![image](https://github.com/user-attachments/assets/b96fb70e-a074-4757-b442-28b213a55a38)
+![image](https://github.com/user-attachments/assets/2948e1f1-9e11-4872-be1d-a68622f8032b)
+![image](https://github.com/user-attachments/assets/d3b62004-7bdf-40f1-be0c-eb6ee166bd38)
+![image](https://github.com/user-attachments/assets/f53dbbc6-8b1b-4063-9de4-c0fee06abe9a)
+
+## Admin Stories
+![image](https://github.com/user-attachments/assets/7af05d9c-2165-49fa-8c6f-466c8a946b85)
+![image](https://github.com/user-attachments/assets/24879ba7-972a-4160-b242-a0248551ba36)
+![image](https://github.com/user-attachments/assets/5c07a1a3-4be2-4603-ac8a-97a654695425)
+![image](https://github.com/user-attachments/assets/5f8f0fb9-d8c0-4fba-903a-dba468756f05)
+![image](https://github.com/user-attachments/assets/cdc6b76c-c645-4242-85b6-0b4db17b1730)
+![image](https://github.com/user-attachments/assets/a119c819-8cd8-483b-b63a-f8735d47eda0)
+![image](https://github.com/user-attachments/assets/7a809d25-dc86-463f-8e3e-6429623b06b2)
