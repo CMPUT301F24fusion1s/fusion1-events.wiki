@@ -16,4 +16,5 @@
 ## Part1 
 
 ## Part2
-[Project Backlog](https://github.com/orgs/CMPUT301F24fusion1s/projects/1?query=sort%3Aupdated-desc+is%3Aopen)
+* [Project Backlog](https://github.com/orgs/CMPUT301F24fusion1s/projects/1?query=sort%3Aupdated-desc+is%3Aopen)
+* [CRC Cards](https://github.com/CMPUT301F24fusion1s/fusion1-events/wiki/CRC-Cards)
