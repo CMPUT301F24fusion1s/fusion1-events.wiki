@@ -9,3 +9,11 @@
 | Mohammed Al Robiay| malrobia        | 
 | Abdul Rahman      | abdul4          | 
 | Moath Ghanem      | myghanem        | 
+
+***
+# Project Parts:
+
+## Part1 
+
+## Part2
+[Project Backlog](https://github.com/orgs/CMPUT301F24fusion1s/projects/1?query=sort%3Aupdated-desc+is%3Aopen)
