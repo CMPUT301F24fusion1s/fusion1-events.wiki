@@ -17,4 +17,5 @@
 
 ## Part2
 * [Project Backlog](https://github.com/orgs/CMPUT301F24fusion1s/projects/1?query=sort%3Aupdated-desc+is%3Aopen)
+* [UI](https://www.figma.com/design/8vTpQyiSzCt3p4jjjyKIeb/301-Project?node-id=0-1&node-type=canvas&t=AHRjwAtRHtQmViU0-0)
 * [CRC Cards](https://github.com/CMPUT301F24fusion1s/fusion1-events/wiki/CRC-Cards)
