@@ -48,4 +48,9 @@
 ## Halfway
 * [UML](https://github.com/CMPUT301F24fusion1s/fusion1-events/wiki/UML)
 
+![image](https://github.com/user-attachments/assets/cd20e855-061e-4756-9541-8690390b62f7)
+
+
+![image](https://github.com/user-attachments/assets/5c3192ad-1e01-489c-b3b5-cb035451d6e9)
+
 ![image](https://github.com/user-attachments/assets/499f7511-4942-4673-8738-e91d80e5cec9)
