@@ -20,3 +20,5 @@
 * [Figma Link](https://www.figma.com/design/8vTpQyiSzCt3p4jjjyKIeb/301-Project?node-id=0-1&node-type=canvas&t=AHRjwAtRHtQmViU0-0)
 * [CRC Cards](https://github.com/CMPUT301F24fusion1s/fusion1-events/wiki/CRC-Cards)
 * [UI mockups](https://github.com/CMPUT301F24fusion1s/fusion1-events/wiki/UI-Mockups)
+## Halfway
+* [UML](https://github.com/CMPUT301F24fusion1s/fusion1-events/wiki/UML)
