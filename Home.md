@@ -22,3 +22,30 @@
 * [UI mockups](https://github.com/CMPUT301F24fusion1s/fusion1-events/wiki/UI-Mockups)
 ## Halfway
 * [UML](https://github.com/CMPUT301F24fusion1s/fusion1-events/wiki/UML)
+
+# Welcome to the fusion1-events wiki!
+# Members
+
+| Name              |   CCID          | 
+|-------------------|-----------------|
+| Ghassan Ebrabish  | ebrabish        | 
+| Ahnaful Hoque     | akmahnaf        | 
+| Uzair Tariq       | umtariq         | 
+| Mohammed Al Robiay| malrobia        | 
+| Abdul Rahman      | abdul4          | 
+| Moath Ghanem      | myghanem        | 
+
+***
+# Project Parts:
+
+## Part1 
+
+## Part2
+* [Project Backlog](https://github.com/orgs/CMPUT301F24fusion1s/projects/1?query=sort%3Aupdated-desc+is%3Aopen)
+* [Figma Link](https://www.figma.com/design/8vTpQyiSzCt3p4jjjyKIeb/301-Project?node-id=0-1&node-type=canvas&t=AHRjwAtRHtQmViU0-0)
+* [CRC Cards](https://github.com/CMPUT301F24fusion1s/fusion1-events/wiki/CRC-Cards)
+* [UI mockups](https://github.com/CMPUT301F24fusion1s/fusion1-events/wiki/UI-Mockups)
+## Halfway
+* [UML](https://github.com/CMPUT301F24fusion1s/fusion1-events/wiki/UML)
+
+![image](https://github.com/user-attachments/assets/499f7511-4942-4673-8738-e91d80e5cec9)
