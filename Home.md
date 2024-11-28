@@ -71,10 +71,10 @@
 
 ![image](https://github.com/user-attachments/assets/7989cc02-5ce9-4741-b14d-1b5fdd01d726)
 
-##Final Checkpoint
+## Final Checkpoint
 
-###Weekly sprints
-**November 20 - November 27**
+### Weekly sprints
+** November 20 - November 27 **
 | Member            |   Task          | 
 |-------------------|-----------------|
 | Ghassan Ebrabish  |         | 
@@ -83,7 +83,7 @@
 | Abdul Rahman      |UI testing           | 
 | Moath Ghanem      |Admin functionality (updating and deleting user profile, deleting events)| 
 
-**November 27 - December 2**
+** November 27 - December 2 **
 | Member            |   Task          | 
 |-------------------|-----------------|
 | Ghassan Ebrabish  |         | 
