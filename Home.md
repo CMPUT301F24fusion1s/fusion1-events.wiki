@@ -74,7 +74,7 @@
 ## Final Checkpoint
 
 ### Weekly sprints
-** November 20 - November 27 **
+**November 20 - November 27**
 
 | Member            |   Task          | 
 |-------------------|-----------------|
@@ -84,7 +84,7 @@
 | Abdul Rahman      |UI testing           | 
 | Moath Ghanem      |Admin functionality (updating and deleting user profile, deleting events)| 
 
-** November 27 - December 2 **
+**November 27 - December 2**
 
 | Member            |   Task          | 
 |-------------------|-----------------|
