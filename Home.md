@@ -73,5 +73,25 @@
 
 ##Final Checkpoint
 
-[UML Link] ==TODO==
+###Weekly sprints
+**November 20 - November 27**
+| Member            |   Task          | 
+|-------------------|-----------------|
+| Ghassan Ebrabish  |         | 
+| Ahnaful Hoque     |Facility, notification functionality         | 
+| Uzair Tariq       |Event functionality (implemented waitlist class, lottery functionality)          |  
+| Abdul Rahman      |UI testing           | 
+| Moath Ghanem      |Admin functionality (updating and deleting user profile, deleting events)| 
+
+**November 27 - December 2**
+| Member            |   Task          | 
+|-------------------|-----------------|
+| Ghassan Ebrabish  |         | 
+| Ahnaful Hoque     |         | 
+| Uzair Tariq       |          |  
+| Abdul Rahman      |           | 
+| Moath Ghanem      |         | 
+
+[UML Link] TODO
+
 
