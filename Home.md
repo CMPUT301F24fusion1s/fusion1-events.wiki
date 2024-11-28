@@ -1,4 +1,4 @@
-### Welcome to the fusion1-events wiki!
+**Welcome to the fusion1-events wiki!**
 # Members
 
 | Name              |   CCID          | 
