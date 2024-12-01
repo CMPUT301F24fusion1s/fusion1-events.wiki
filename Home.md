@@ -78,21 +78,21 @@
 
 | Member            |   Task          | 
 |-------------------|-----------------|
-| Ghassan Ebrabish  |         | 
-| Ahnaful Hoque     |Facility, notification functionality         | 
-| Uzair Tariq       |Event functionality (implemented waitlist class, lottery functionality)          |  
-| Abdul Rahman      |UI testing           | 
-| Moath Ghanem      |Admin functionality (updating and deleting user profile, deleting events)| 
+| Ghassan Ebrabish  |Admin functionalities : Browse events (US 03.04.01), Browse profiles (US 03.05.01), Remove images (03.03.01), Browse images (US 03.06.01), Remove facilities (US 03.07.01)| 
+| Ahnaful Hoque     |Create and manage facility profile (US 02.01.03)      | 
+| Uzair Tariq       |Event functionalities: waitlist class (US 02.02.01), lottery functionality(US 02.05.02))          |  
+| Abdul Rahman      |UI testing, GitHub Wiki           | 
+| Moath Ghanem      |Admin functionalities : Browse events (US 03.04.01), Browse profiles (US 03.05.01), Remove images (03.03.01), Browse images (US 03.06.01), Remove facilities (US 03.07.01)| 
 
 **November 27 - December 2**
 
 | Member            |   Task          | 
 |-------------------|-----------------|
-| Ghassan Ebrabish  |         | 
-| Ahnaful Hoque     |         | 
-| Uzair Tariq       |          |  
+| Ghassan Ebrabish  |View map of entrants on waiting list (US 02.02.02), display geolocation requirement warning (US 01.08.01) | 
+| Ahnaful Hoque     |US          | 
+| Uzair Tariq       |Create manage event page, Re-run lottery for cancelled/rejected entrants (US 02.05.03)          |  
 | Abdul Rahman      |           | 
-| Moath Ghanem      |         | 
+| Moath Ghanem      |View map of entrants on waiting list (US 02.02.02)         | 
 
 [UML Link] TODO
 
