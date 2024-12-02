@@ -47,15 +47,21 @@
 | - keep track of list of entrants on the waitlist | - Organizer |
 | | - Administrator |  
 
-| Event | |
-|------------|--------------|
-| **Responsibilities** | **Collaborators** |
-| - Hold information about the event |  - Administrator |
-| - Keep track of interested, invited, accepted, declined, and cancelled entrants | - Entrant |
-| - Allow organizer to view his event details | - System |
-| - Run the lottery| - WaitList|
-| - Re-run the lottery if someone quits after winning the lottery| - Organizer|
-| - Notify the winners of the lottery who haven't opted out||
+### CRC Card for `Event` Class
+
+| **Class**           | **Event**                                      |
+|---------------------|-----------------------------------------------|
+| **Responsibilities** | **Collaborators**                              |
+| - Hold information about the event, such as name, date, location, and description |- Administrator   |
+| - Keep track of interested, invited, accepted, declined, and cancelled entrants |- Entrant         |
+| - Convert event data to/from Firestore documents | - FirebaseManager |
+| - Generate QR code for the event | - QRCode          |
+| - Run a lottery to determine which waiting entrants get invited | - WaitList        |
+| - Re-run the lottery if someone opts out after being selected | - Organizer       |
+| - Send notifications to winners of the lottery who haven't opted out | - UtilityMethods  |
+| - Allow organizer to view event details | - System         |
+| - Store event data, such as the poster and QR code, and convert them to/from Base64 |
+
 
 
 |Administrator||
