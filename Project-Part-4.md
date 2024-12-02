@@ -24,3 +24,98 @@
 # UML
 
 # CRC Cards
+
+| **Admin**              |                    |
+|------------------------|--------------------|
+| **Responsibilities**   | **Collaborators**  |
+| - Browse and Remove events from the system              | - Event               |
+| - Browse and Remove users from the system               | - User                |
+| - Browse and Remove profile images of entrants          | - Entrant             |
+
+| **Entrant**            |                    |
+|------------------------|--------------------|
+| **Responsibilities**   | **Collaborators**  |
+| - Join the waitlist of an event              | - Event               |
+| - Quit the waitlist of an event              | - UtilityMethods      |
+| - Accept invitation from event organizer     | - MainActivity        |
+| - Reject invitation from event organizer     | - User                |
+| - Enable or disable notifications            |                      |
+
+| **Event**           |                                       |
+|---------------------|-----------------------------------------------|
+| **Responsibilities** | **Collaborators**                              |
+| - Hold information about the event, such as name, date, location, and description |- Administrator   |
+| - Keep track of interested, invited, accepted, declined, and cancelled entrants |- Entrant         |
+| - Generate QR code for the event | - QRCode          |
+| - Run a lottery to determine which waiting entrants get invited | - WaitList        |
+| - Re-run the lottery if someone opts out after being selected | - Organizer       |
+| - Send notifications to winners of the lottery who haven't opted out | - UtilityMethods  |
+| - Allow organizer to view event details | - FirebaseManager |
+| - Store event data, such as the poster and QR code, and convert them to/from Base64 | |
+
+| **Facility**           |                    |
+|------------------------|--------------------|
+| **Responsibilities**   | **Collaborators**  |
+| - Store facility name and location           | - FirebaseManager             |
+| - Update facility details (name, location) | - Event          |
+| - Track facility schedule| |
+
+| **FirebaseManager**                        |                           |
+|--------------------------------------------|---------------------------|
+| **Responsibilities**                       | **Collaborators**         |
+| - Add, update, and retrieve users in Firestore | - Entrant               |
+| - Manage events (add, update, retrieve, delete) | - Event                |
+| - Manage facilities (add, delete, retrieve)  | - Facility               |
+| - Handle notifications for users (get, update, check messages) | - Notification |
+| - Create user based on role (Admin, Entrant, Organizer) | - Admin               |
+| - Manage profile images for users           | - UtilityMethods         |
+| |  - Organizer |
+
+| **Notification**                            |                           |
+|---------------------------------------------|---------------------------|
+| **Responsibilities**                        | **Collaborators**         |
+| - Allow organizers and admins to send notification  | - FirebaseManager    |
+| - Allow entrants to receive notification  | - Admin                        |
+| - Set the delivery status of the notification | - Organizer                |
+| | -Entrant |
+
+| Organizer ||
+|------------|--------------|
+| **Responsibilities** | **Collaborators** |
+| - Create event   | - System  |
+| - Upload and update poster for an event  | - Event  |
+| - Determine the time and duration   | - WaitList  |
+| - Create a QR code | - Facility|
+| - Determine the number of entrants | - Entrant |
+| - Monitor entrants list and access the final list | |
+| - cancel entrants who quite or didn't accept invitation | |
+| - Create and manage facility | |
+| - Store hash data of the generated QR code| |
+
+| **QRCode**                                 |                           |
+|--------------------------------------------|---------------------------|
+| **Responsibilities**                       | **Collaborators**         |
+| - Generate QR code for an event            | - Event                   |
+| - Provide QR code bitmap and hash          | - FirebaseManager        |
+| - Generate hash for QR code based on event ID |                         |
+
+| **User**               |                    |
+|------------------------|--------------------|
+| **Responsibilities**   | **Collaborators**  |
+| - Save profile information           | - FirebaseManager               |
+| - Update profile information         |                        |
+| - Opt out of notifications           |                        |
+| - Update user role                   |                        |
+| - Associate user with device ID      |                        |
+| - Remove profile image               |                        |
+
+| **UtilityMethods**                         |                           |
+|--------------------------------------------|---------------------------|
+| **Responsibilities**                       | **Collaborators**         |
+| - Encode a Bitmap image to a Base64 string | - Event                  |
+| - Decode a Base64 string to a Bitmap image | - FirebaseManager                  |
+| - Convert a list of UUIDs to a list of strings | -                   |
+| - Convert a list of strings to a list of UUIDs | -                   |
+
+
+
