@@ -222,7 +222,7 @@ Admin main menu
 
 Admin view and delete user profiles
 
-![image](https://github.com/user-attachments/assets/4cabd7a9-b09b-4560-8d39-ff0b4c3383e4)
+![image](https://github.com/user-attachments/assets/73e7ee78-9bb5-46f6-b877-5ae7cdd98928)
 
 
 Admin event details
