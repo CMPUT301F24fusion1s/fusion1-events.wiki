@@ -224,6 +224,9 @@ Admin view and delete user profiles
 
 ![image](https://github.com/user-attachments/assets/73e7ee78-9bb5-46f6-b877-5ae7cdd98928)
 
+Admin browse events
+
+![image](https://github.com/user-attachments/assets/d08760f9-9e8e-45f1-9b95-0b4b77f70424)
 
 Admin event details
 
