@@ -23,7 +23,8 @@
 
 # UML
 
-![image](https://github.com/user-attachments/assets/f0a05d1e-2de0-4a26-b646-d833bd362877)
+![image](https://github.com/user-attachments/assets/685b7b7e-e800-48d6-bac0-4e6173e3be1a)
+
 
 # CRC Cards
 
