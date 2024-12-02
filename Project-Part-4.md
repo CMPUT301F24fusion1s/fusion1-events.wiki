@@ -23,6 +23,8 @@
 
 # UML
 
+![image](https://github.com/user-attachments/assets/f0a05d1e-2de0-4a26-b646-d833bd362877)
+
 # CRC Cards
 
 | **Admin**              |                    |
