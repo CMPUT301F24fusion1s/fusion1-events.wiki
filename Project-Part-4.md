@@ -122,3 +122,106 @@
 
 # UI mockups
 
+Welcome screen when app launches
+
+![image](https://github.com/user-attachments/assets/554b52c3-bb8f-411d-9056-11e39be68228)
+
+Home Screen of the App
+
+![image](https://github.com/user-attachments/assets/8d19bdd4-86c6-4620-b52a-a8dfc19014fc)
+
+View Profile screen
+
+![image](https://github.com/user-attachments/assets/da6743c5-f2c9-476f-a535-3ce77c3f7ca1)
+
+Edit profile Screen
+
+![image](https://github.com/user-attachments/assets/1ba6174d-4f38-4e08-9a92-ba2b431ff65d)
+
+Notification Screen
+
+![image](https://github.com/user-attachments/assets/0a1f1557-9b92-4acd-8b9f-e6fc95426c63)
+
+Notification pop up
+
+![image](https://github.com/user-attachments/assets/83b2c19c-2519-4f30-9531-45e3d0c28b95)
+
+QR code Scanner
+
+![image](https://github.com/user-attachments/assets/483058d4-3b98-4539-97b5-2c1e94016009)
+
+Events home page
+
+![image](https://github.com/user-attachments/assets/965e2cc5-f619-433e-b24e-95ecdf7f5761)
+
+Create event page
+
+![image](https://github.com/user-attachments/assets/c577ed24-c6c6-4de2-b9fc-930ac039d3f2)
+
+Manage events you are the organizer of
+
+![image](https://github.com/user-attachments/assets/c9a51fa7-d944-489b-baa2-413510d543c2)
+
+Manage event options
+
+![image](https://github.com/user-attachments/assets/ef0d2e5f-022a-49f4-b37b-02388b22b515)
+
+View entrants screen
+
+![image](https://github.com/user-attachments/assets/9ac455f6-b39d-4b99-9dc3-9a44d48837e1)
+
+Update event page
+
+![image](https://github.com/user-attachments/assets/bc33c469-1ced-4051-ac1f-29b61a94d926)
+
+View QR Code
+
+![image](https://github.com/user-attachments/assets/e46ecab6-0270-44e1-b50a-ea6fe48dea86)
+
+After Scanning the event qr code
+
+![image](https://github.com/user-attachments/assets/65e5e632-8037-44ff-8db6-268d40c3f435)
+
+After joining the waitlist
+
+![image](https://github.com/user-attachments/assets/adc91d12-5f0d-4bae-9248-9ea60cad076f)
+
+After winning the lottery screen
+
+![image](https://github.com/user-attachments/assets/cda58811-f927-4f99-8822-31600c90f913)
+
+Reply to invite after winning the lottery screen
+
+![image](https://github.com/user-attachments/assets/d180958c-2c1d-4fb0-8998-842300cd93bd)
+
+
+After accepting the event invite
+
+![image](https://github.com/user-attachments/assets/62661383-4226-494f-82bb-c55b526d5376)
+
+Confirmation before cancelling accepted event
+
+![image](https://github.com/user-attachments/assets/68c70b05-cf5d-4853-b5e9-6818237cad59)
+
+Facility home screen
+
+![image](https://github.com/user-attachments/assets/463df1d7-ede9-4811-883b-065898fae9a7)
+
+Add a facility
+
+![image](https://github.com/user-attachments/assets/9dfb1493-8466-4cdd-a409-42fd91980536)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
