@@ -211,6 +211,11 @@ Add a facility
 
 ![image](https://github.com/user-attachments/assets/9dfb1493-8466-4cdd-a409-42fd91980536)
 
+Edit a facility
+
+![image](https://github.com/user-attachments/assets/3f791d47-fbde-4b44-8a76-c7c2af0a44a0)
+
+
 
 
 
