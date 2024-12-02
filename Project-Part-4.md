@@ -21,4 +21,6 @@
 | Abdul Rahman      |UI testing (US 02.01.03), GitHub Wiki, Notifications from Organizer (US 02.07.01, US 02.07.02, US 02.07.03)| 
 | Moath Ghanem      |View map of entrants on waiting list (US 02.02.02)         | 
 
-[UML Link] TODO
+# UML
+
+# CRC Cards
