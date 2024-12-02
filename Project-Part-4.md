@@ -70,6 +70,7 @@
 | - Create user based on role (Admin, Entrant, Organizer) | - Admin               |
 | - Manage profile images for users           | - UtilityMethods         |
 | |  - Organizer |
+| | -User |
 
 | **Notification**                            |                           |
 |---------------------------------------------|---------------------------|
