@@ -218,6 +218,21 @@ Edit a facility
 
 ![image](https://github.com/user-attachments/assets/3f791d47-fbde-4b44-8a76-c7c2af0a44a0)
 
+Admin main menu
+
+![image](https://github.com/user-attachments/assets/198b367a-dea6-4c94-803f-f4da85b114ba)
+
+Admin view and delete user profiles
+
+![image](https://github.com/user-attachments/assets/4cabd7a9-b09b-4560-8d39-ff0b4c3383e4)
+
+
+Admin event details
+
+![image](https://github.com/user-attachments/assets/919748d2-cead-43ed-be2d-637f7cd10966)
+
+
+
 
 
 
