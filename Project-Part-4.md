@@ -70,7 +70,7 @@
 | - Create user based on role (Admin, Entrant, Organizer) | - Admin               |
 | - Manage profile images for users           | - UtilityMethods         |
 | |  - Organizer |
-| | -User |
+| | - User |
 
 | **Notification**                            |                           |
 |---------------------------------------------|---------------------------|
@@ -78,7 +78,7 @@
 | - Allow organizers and admins to send notification  | - FirebaseManager    |
 | - Allow entrants to receive notification  | - Admin                        |
 | - Set the delivery status of the notification | - Organizer                |
-| | -Entrant |
+| | - Entrant |
 
 | Organizer ||
 |------------|--------------|
