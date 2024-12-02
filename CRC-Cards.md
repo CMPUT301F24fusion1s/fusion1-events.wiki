@@ -1,10 +1,13 @@
 
-| User ||
-|------------|--------------|
-| **Responsibilities** | **Collaborators** |
-| - Save profile information   | - System  |
-| - Update profile information   |   |
-| - Opt out of notifications| |
+| **User**               |                    |
+|------------------------|--------------------|
+| **Responsibilities**   | **Collaborators**  |
+| - Save profile information           | - System               |
+| - Update profile information         |                        |
+| - Opt out of notifications           |                        |
+| - Update user role                   |                        |
+| - Associate user with device ID      |                        |
+| - Remove profile image               |                        |
 
 | Entrant ||
 |------------|--------------|
