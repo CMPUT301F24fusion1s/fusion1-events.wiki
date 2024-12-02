@@ -121,8 +121,6 @@
 | - Convert a list of UUIDs to a list of strings | -                   |
 | - Convert a list of strings to a list of UUIDs | -                   |
 
-# UML Diagram
-
 # UI mockups
 
 Welcome screen when app launches
@@ -230,6 +228,8 @@ Admin view and delete user profiles
 Admin event details
 
 ![image](https://github.com/user-attachments/assets/919748d2-cead-43ed-be2d-637f7cd10966)
+
+
 
 
 
